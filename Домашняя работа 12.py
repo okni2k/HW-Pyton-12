@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 from collections import Counter
 import asyncio
 
-pcap_file = r"C:\Users\User\Desktop\Python\maga\12\dhcp.pcapng"
+pcap_file = r"C:\Users\strachuk\Downloads\dhcp.pcapng"
 
 # Создаем event loop для pyshark
 try:
